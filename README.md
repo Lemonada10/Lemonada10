@@ -38,18 +38,24 @@ I focus on separating **ingestion**, **storage**, **standardization**, **busines
 
 | Project | Engineering highlights | Links |
 | --- | --- | --- |
-| **Campus Guide** (team project) | React Native / TypeScript application for indoor and outdoor campus navigation, map interactions, and class-based routing. Contributed frontend screens and tests. | [Code](https://github.com/SOEN-390-MakeSoft/SOEN-390-MakeSoft) · [Case study](https://firas-portfolio-zhdz.vercel.app/projects/concordia-campus-guide) |
-| **Focus Tracker** (team project) | Browser-based attention-estimation app with webcam landmarks, real-time feedback, session history, and Excel exports. Contributed React interfaces and reporting features. | [Code](https://github.com/Anthony4044/Focus-Tracker-AI) · [Case study](https://firas-portfolio-zhdz.vercel.app/projects/mindfulness-focus-tracker-ai) |
-| **Peer Review** (team project) | Full-stack peer-evaluation app with student/instructor workflows, REST APIs, relational data, and role-aware UI. | [Code](https://github.com/Anthony4044/MakeSoft-SOEN341_Project_F24) · [Case study](https://firas-portfolio-zhdz.vercel.app/projects/peer-review-web-app) |
-| **Portfolio website** | Next.js, TypeScript, Tailwind CSS, structured project case studies, responsive UI. | [Code](https://github.com/Lemonada10/Firas_Portfolio) · [Live site](https://firas-portfolio-zhdz.vercel.app/) |
+| **WashSlot** (team project) | FastAPI, PostgreSQL and React reservation system. Transaction-safe bookings; my contributions include structured logging, correlation IDs, scheduled availability, Docker and health checks. | [Code](https://github.com/Lemonada10/WashSlot) · [Observability & availability PR](https://github.com/Anthony4044/WashSlot/pull/137) |
+| **IRIS** (capstone team project) | Django, React and PostgreSQL redistribution platform for a Montréal nonprofit. My contributions include transactional pickup confirmation, scheduled household expiry and privacy regression tests. In active development. | [Code](https://github.com/Lemonada10/iris) · [Pickup API PR](https://github.com/B-A-D-R-SL/iris/pull/684) · [Case study](https://firas-portfolio-zhdz.vercel.app/projects/iris) |
+| **CampusGuide** (team project) | React Native, TypeScript and Spring Boot campus navigation. I implemented cross-campus shuttle routing, indoor travel-time previews, room search and navigation flows. | [Code](https://github.com/Lemonada10/CampusGuide) · [Case study](https://firas-portfolio-zhdz.vercel.app/projects/concordia-campus-guide) |
+| **Focus Tracker AI** (team project) | React study assistant integrating pretrained facial-landmark and gaze-estimation models, live feedback and session reporting. My contributions focused on the UI and session workflows. | [Code](https://github.com/Lemonada10/Focus-Tracker-AI) · [Case study](https://firas-portfolio-zhdz.vercel.app/projects/mindfulness-focus-tracker-ai) |
+| **Portfolio website** | Next.js, TypeScript, Tailwind CSS, responsive design and structured engineering case studies. | [Code](https://github.com/Lemonada10/Firas_Portfolio) · [Live site](https://firas-portfolio-zhdz.vercel.app/) |
 
-**Selected merged contributions (my pull requests):** [Indoor navigation and travel-time UI](https://github.com/SOEN-390-MakeSoft/SOEN-390-MakeSoft/pull/259) · [Cross-campus shuttle routing and tests](https://github.com/SOEN-390-MakeSoft/SOEN-390-MakeSoft/pull/179) · [Focus Tracker UI foundation](https://github.com/Anthony4044/Focus-Tracker-AI/pull/3) · [Peer Review sign-in tests](https://github.com/Anthony4044/MakeSoft-SOEN341_Project_F24/pull/149).
+**Selected merged contributions in the original team repositories**
+
+- **WashSlot:** [Structured logs, correlation IDs & availability jobs](https://github.com/Anthony4044/WashSlot/pull/137) · [Docker & operational health](https://github.com/Anthony4044/WashSlot/pull/136).
+- **IRIS:** [Transactional pickup confirmation](https://github.com/B-A-D-R-SL/iris/pull/684) · [Scheduled household expiry](https://github.com/B-A-D-R-SL/iris/pull/839).
+- **CampusGuide:** [Shuttle routing and tests](https://github.com/SOEN-390-MakeSoft/SOEN-390-MakeSoft/pull/179) · [Indoor navigation improvements (collaborative PR)](https://github.com/SOEN-390-MakeSoft/SOEN-390-MakeSoft/pull/259).
+- **Focus Tracker AI:** [React UI foundation](https://github.com/Anthony4044/Focus-Tracker-AI/pull/3).
 
 **Project snapshots**
 
-<a href="https://firas-portfolio-zhdz.vercel.app/projects/concordia-campus-guide"><img src="https://raw.githubusercontent.com/Lemonada10/Firas_Portfolio/main/public/projects/makesoft/screen-sgw-map.png" alt="Campus Guide map view" height="170" /></a>
-<a href="https://firas-portfolio-zhdz.vercel.app/projects/mindfulness-focus-tracker-ai"><img src="https://raw.githubusercontent.com/Lemonada10/Firas_Portfolio/main/public/projects/focus-tracker/active-session.png" alt="Focus Tracker live session" height="170" /></a>
-<a href="https://firas-portfolio-zhdz.vercel.app/projects/peer-review-web-app"><img src="https://raw.githubusercontent.com/Lemonada10/Firas_Portfolio/main/public/projects/peer-review/instructor-dashboard.png" alt="Peer Review dashboard" height="170" /></a>
+<a href="https://github.com/Lemonada10/iris"><img src="https://raw.githubusercontent.com/Lemonada10/Firas_Portfolio/main/public/projects/iris/pickup-mockup.png" alt="IRIS pickup design mockup" height="170" /></a>
+<a href="https://github.com/Lemonada10/CampusGuide"><img src="https://raw.githubusercontent.com/Lemonada10/Firas_Portfolio/main/public/projects/makesoft/screen-sgw-map.png" alt="CampusGuide map view" height="170" /></a>
+<a href="https://github.com/Lemonada10/Focus-Tracker-AI"><img src="https://raw.githubusercontent.com/Lemonada10/Firas_Portfolio/main/public/projects/focus-tracker/active-session.png" alt="Focus Tracker live session" height="170" /></a>
 
 ### Technologies I work with
 
